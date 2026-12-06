@@ -34,6 +34,14 @@
 - **University Analytics & Committees:** Explore enrollment and graduation trend charts, gender and faculty breakdowns, leadership committees, and official portal documents from within your signed-in workspace.
 - **OEM Background Survival & App Lock:** Built-in battery and autostart diagnostics with direct settings shortcuts for Xiaomi/HyperOS, Samsung, OPPO, Vivo, and Huawei—paired with Biometric/PIN app lock and screen-capture privacy.
 - **Material You Expressive + 7 Palettes:** Dynamic system theming alongside **EPU Navy**, **AMOLED Black**, **Yin & Yang**, **Emerald**, **Amethyst**, and **Sunset**, engineered with full RTL/Bidi precision.
+- **Predictive Back & Floating Updater:** Live gesture destination previews across tabs and screens with synchronized headers and fluid bottom bar transitions, plus a non-blocking floating updater above the navigation bar.
+
+---
+
+## What's New in `v1.1.0`
+
+- **Predictive Back Navigation:** Live destination previews across tabs, sub-pages, and Grades views with synchronized header and bottom bar animations (including 3-button hold readiness for Android 16+).
+- **Floating In-App Updater:** Minimal, floating update banner positioned cleanly above the bottom navigation bar with smart scroll clearance and a localized **More Detail** release-notes sheet.
 
 ---
 
