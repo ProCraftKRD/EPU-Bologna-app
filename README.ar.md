@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download v1.1.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20v1.1.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.2.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20v1.2.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%7C%20%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%20%7C%20English-1A417A?style=for-the-badge)](README.ar.md)
 [![Direct HTTPS](https://img.shields.io/badge/%D8%A8%D9%84%D8%A7%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-HTTPS%20%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -38,10 +38,15 @@
 
 ---
 
-## الجديد في الإصدار `v1.1.0`
+## الجديد في الإصدار `v1.2.0`
 
-- **التنقل التنبؤي للخلف:** معاينات حية للوجهة عبر التبويبات والصفحات الفرعية والدرجات مع حركات متزامنة للشريط العلوي وشريط التنقل السفلي (مع الجاهزية للضغط المطول في أندرويد 16+).
-- **المحدّث العائم داخل التطبيق:** بطاقة تحديث عائمة وخفيفة فوق شريط التنقل السفلي مع إزاحة تمرير ذكية ونافذة محلية لتفاصيل التحديث.
+- **التسجيل التفاعلي للامتحانات:** **تسجيل**، **تثبيت الدرجة**، **حذف**، **انسحاب**، و**التراجع عن السحب** مباشرةً عبر البطاقات والشبكة والجدول — مع نوافذ تأكيد وتحذيرات التثبيت، والتنبيه الرسمي وفترة التسجيل، و**دليل التسجيل (PDF)**.
+- **تنبيهات النتائج النهائية والامتحانات:** مراقبة تلقائية للنتائج النهائية وتسجيل الامتحانات بإشعارات ثلاثية اللغات وفتح مباشر عند الضغط، مع حماية كاملة من التنبيهات الوهمية عند تبديل اللغة.
+- **إصلاحات شاملة للوضع العربي:** إصلاح عداد المواد في الرئيسية، وشارات ECTS والعناوين العربية في الدرجات، وتفاصيل وإنذارات الغيابات، وحالة وتذييل النتائج النهائية، وصفحات الامتحانات والمواد والإحصائيات.
+
+### سابقاً في الإصدار `v1.1.0`
+
+- **التنقل التنبؤي للخلف والمحدّث العائم:** معاينات حية للوجهة عبر التبويبات والصفحات والدرجات مع بطاقة تحديث عائمة فوق شريط التنقل.
 
 ---
 
@@ -60,8 +65,8 @@
 
 | العنصر | القيمة |
 | :--- | :--- |
-| **أحدث إصدار** | [**`v1.1.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `A318D4F72AA0E794A10B15D86817D30A18B47E9DC6C268313506547A56BD76D1` |
+| **أحدث إصدار** | [**`v1.2.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `E33B3D87B39174D6B634C0D860943F1C782D4476BCAB29B323F987080D0A1DF6` |
 | **بصمة التوقيع (SHA-256)** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---

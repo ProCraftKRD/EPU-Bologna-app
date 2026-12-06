@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download v1.1.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.1.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.2.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.2.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge)](README.md)
 [![Direct HTTPS](https://img.shields.io/badge/Zero%20Ads-Direct%20HTTPS-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -38,10 +38,15 @@
 
 ---
 
-## What's New in `v1.1.0`
+## What's New in `v1.2.0`
 
-- **Predictive Back Navigation:** Live destination previews across tabs, sub-pages, and Grades views with synchronized header and bottom bar animations (including 3-button hold readiness for Android 16+).
-- **Floating In-App Updater:** Minimal, floating update banner positioned cleanly above the bottom navigation bar with smart scroll clearance and a localized **More Detail** release-notes sheet.
+- **Interactive Exam Registration:** **Register**, **Freeze Mark**, **Drop**, **Withdraw**, and **Undo Drop** natively across Cards, Grid, Table, and detail sheets—with safety confirmation prompts, official notice & window dates, coursework eligibility notes, and the official **Exam Registration Guide (PDF)**.
+- **Final Results & Exam Alerts:** Monitors **Final Results** and **Exam Registrations** in background and foreground syncs with trilingual notifications, Updates Sheet deep-links, and language-switch false-alert protection.
+- **Arabic Mode & Parser Fixes:** Fixed Home hero module count (`0` -> real count), Grades ECTS badges & localized Arabic titles, Absence thresholds/remaining hours/notes, Final Results status & footer localization, and Exams/Modules/Public Stats Arabic support.
+
+### Previously in `v1.1.0`
+
+- **Predictive Back Navigation & Floating Updater:** Live destination previews across tabs, sub-pages, and Grades views plus a lightweight floating in-app updater above the bottom bar.
 
 ---
 
@@ -60,8 +65,8 @@
 
 | Item | Value |
 | :--- | :--- |
-| **Latest Release** | [**`v1.1.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `A318D4F72AA0E794A10B15D86817D30A18B47E9DC6C268313506547A56BD76D1` |
+| **Latest Release** | [**`v1.2.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `E33B3D87B39174D6B634C0D860943F1C782D4476BCAB29B323F987080D0A1DF6` |
 | **Signing Certificate SHA-256** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---

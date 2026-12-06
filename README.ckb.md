@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download v1.1.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AF%D8%A7%DA%AF%D8%B1%D8%AA%D9%86%DB%8C%20v1.1.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.2.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AF%D8%A7%DA%AF%D8%B1%D8%AA%D9%86%DB%8C%20v1.2.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/%D8%B2%D9%85%D8%A7%D9%86-%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%20%7C%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%7C%20English-1A417A?style=for-the-badge)](README.ckb.md)
 [![Direct HTTPS](https://img.shields.io/badge/%D8%A8%DB%8E%20%DA%95%DB%8C%DA%A9%D9%84%D8%A7%D9%85-HTTPS%20%DA%95%D8%A7%D8%B3%D8%AA%DB%95%D9%88%D8%AE%DB%86-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -38,10 +38,15 @@
 
 ---
 
-## نوێکارییەکانی وەشانی `v1.1.0`
+## نوێکارییەکانی وەشانی `v1.2.0`
 
-- **گەڕانەوەی پێشبینیکراو (Predictive Back):** پێشبینیی زیندووی پەڕەکان لە نێوان تابەکان، لاپەڕە لاوەکییەکان و نمرەکاندا لەگەڵ ئەنیمەیشنی هاوڕێکی سەردێڕ و باری خوارەوە (بە ئامادەیی بۆ گرتنی دوگمەی گەڕانەوە لە ئەندرۆید ١٦+).
-- **نوێکەرەوەی سەرئاوکەوتووی ناو ئەپ:** کارتی سووک و سەرئاوکەوتووی نوێکردنەوە لەسەر باری خوارەوە بە مەودای خۆکاری سکڕۆڵکردن و پەڕەی وردەکارییەکان بە هەر سێ زمانەکە.
+- **تۆمارکردنی کارلێکیی تاقیکردنەوەکان:** **تۆمارکردن**، **جێگیرکردنی نمرە**، **درۆپ**، **پاشگەزبوونەوە** و **گەڕاندنەوە** ڕاستەوخۆ لەناو ئەپدا بە شێوازەکانی کارت، تۆڕ و خشتە — لەگەڵ پەنجەرەی دڵنیاکردنەوە، ئاگاداریی فەرمی، ماوەی تۆمارکردن و **ڕێبەری PDF**.
+- **ئاگادارکردنەوەی ئەنجامی کۆتایی و تاقیکردنەوەکان:** چاودێریی خۆکاری ئەنجامی کۆتایی و تاقیکردنەوەکان بە هەر سێ زمانەکە و گەیاندنی ڕاستەوخۆ، لەگەڵ پاراستن دژی نۆتیفیکەیشنی هەڵە لە کاتی گۆڕینی زماندا.
+- **چاکسازیی تەواوی دۆخی عەرەبی:** چارەسەرکردنی ژمارەی بابەتەکان لە سەرەتا، ECTS و ناونیشانی عەرەبی لە نمرەکان، وردەکاری و ئاگاداریی ئامادەنەبوون، دۆخی ئەنجامی کۆتایی و ئامارە گشتییەکان.
+
+### پێشتر لە وەشانی `v1.1.0`
+
+- **گەڕانەوەی پێشبینیکراو و نوێکەرەوەی سەرئاوکەوتوو:** پێشبینیی زیندووی پەڕەکان لە نێوان تابەکان و نمرەکاندا لەگەڵ کارتی سووکی نوێکردنەوە لەسەر باری خوارەوە.
 
 ---
 
@@ -60,8 +65,8 @@
 
 | بڕگە | بەها |
 | :--- | :--- |
-| **دوایین وەشان** | [**`v1.1.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `A318D4F72AA0E794A10B15D86817D30A18B47E9DC6C268313506547A56BD76D1` |
+| **دوایین وەشان** | [**`v1.2.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `E33B3D87B39174D6B634C0D860943F1C782D4476BCAB29B323F987080D0A1DF6` |
 | **پەنجەمۆری واژۆ (SHA-256)** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---
