@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download v1.0.1](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.0.1&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.1.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.1.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge)](README.md)
 [![Direct HTTPS](https://img.shields.io/badge/Zero%20Ads-Direct%20HTTPS-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -52,8 +52,8 @@
 
 | Item | Value |
 | :--- | :--- |
-| **Latest Release** | [**`v1.0.1` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `019FDE29E7B52BE4ED7504B843769EBBEAD55FBDAD6D1FA11A579AB4C9A05218` |
+| **Latest Release** | [**`v1.1.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `A318D4F72AA0E794A10B15D86817D30A18B47E9DC6C268313506547A56BD76D1` |
 | **Signing Certificate SHA-256** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---
