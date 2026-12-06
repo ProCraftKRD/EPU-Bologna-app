@@ -28,7 +28,6 @@
 
 <br />
 
-- **Zero-Wait Offline Startup:** Cold-opens directly into cached Home KPIs, grades, modules, exams, and absences with zero blank loading screens, then silently refreshes and highlights only changed items.
 - **Cross-Language Grade Diff Engine:** Background checks (configurable **15 min – 3 hr**) compare numeric scores and module identities rather than translated labels—eliminating false alerts when switching between Kurdish Sorani, Arabic, and English.
 - **3-View Grades + One-Tap Privacy Mask:** Switch effortlessly between **Cards**, **Grid**, and full **Table** breakdowns, mask all scores (`••••`) in public with one tap, and jump straight from any update notification to that exact module or absence card.
 - **8-Hour Absence Guard & Official PDF Export:** Tracks module absence hours with live percentage bars and warning countdowns, and exports your official university **Final Results** certificate straight to Print or PDF in one tap.
