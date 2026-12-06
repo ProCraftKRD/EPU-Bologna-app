@@ -1,66 +1,74 @@
 <div align="center">
 
-# EPU Bologna
+**English** &nbsp;·&nbsp; [**کوردی (سۆرانی)**](README.ckb.md) &nbsp;·&nbsp; [**العربية**](README.ar.md)
 
-**The Modern Mobile Companion for Erbil Polytechnic University (EPU) Students**
+<br />
 
-[![Latest Release](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Release&style=for-the-badge&color=1A417A)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
-[![Languages](https://img.shields.io/badge/Languages-English%20%7C%20%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%20%7C%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-0F766E?style=for-the-badge)](README.md)
+<img src="assets/hero-en.png" alt="EPU Bologna — Android Companion for Erbil Polytechnic University Students" width="100%" />
 
-**English** · [**کوردی (سۆرانی)**](README.ckb.md) · [**العربية**](README.ar.md)
+<br /><br />
+
+[![Download v1.0.0](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20APK&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge)](README.md)
+[![Privacy](https://img.shields.io/badge/Ads-Zero%20Ads-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
 
 </div>
 
 ---
 
 > [!NOTE]
-> **Independent Student Utility & Closed-Source Distribution**  
-> **EPU Bologna** is an independent Android application created by **Mohammed Sabir (ProCraftKRD)** and is not an official app of Erbil Polytechnic University. This repository hosts official compiled releases and documentation only.
+> **Independent Student Companion · Closed-Source Release**  
+> **EPU Bologna** is independently built by **Mohammed Sabir (ProCraftKRD)** and is not an official application of Erbil Polytechnic University. This repository hosts official signed releases and documentation only.
 
 ## Why EPU Bologna?
 
-Checking grades, attendance limits, exam schedules, and final results on a phone browser shouldn't mean zooming into tiny desktop tables or staring at loading screens on slow campus connections. **EPU Bologna** transforms the entire university portal experience into a fast, fluid, offline-ready mobile companion built around how students actually use it every day.
+Checking your grades, absence limits, exam schedules, and final results on a mobile browser shouldn't mean pinching into tiny desktop tables or staring at blank pages on weak campus connections. **EPU Bologna** brings your entire student portal together in a calm, instant, offline-ready experience tailored for mobile.
 
-| Everyday Experience | Portal in Mobile Browser | EPU Bologna App |
+| Everyday Moment | Portal in Mobile Browser | EPU Bologna App |
 | :--- | :--- | :--- |
-| **Opening on weak or no internet** | Blank screen until pages reload | **Instant launch** with saved academic data ready offline |
-| **New grade or absence updates** | Manual refreshing over and over | **Automatic background alerts** with a full change timeline |
-| **Reading grades & module details** | Tiny nested tables requiring pinch-zoom | **Switchable Cards, Grid & Table views** tuned for touch |
-| **8-hour absence limit tracking** | Scattered numbers across subjects | **Visual warning bars** showing remaining safe hours |
-| **Language switching** | Manual re-navigation & mixed formatting | **One-tap Kurdish, Arabic & English** with portal sync |
-| **Official Final Results export** | Awkward web print formatting | **One-tap official PDF / Print** ready to save or share |
+| **Opening offline or on weak data** | Blank screen until pages reload | **Opens instantly** with saved academic data ready offline |
+| **Checking for new marks** | Manual refreshing over and over | **Automatic background alerts** with a full change timeline |
+| **Viewing grades & module breakdown** | Nested desktop tables | **Switchable Cards, Grid & Table views** built for touch |
+| **Tracking the 8-hour absence limit** | Scattered numbers across subjects | **Visual warning indicators** showing remaining safe hours |
+| **Switching languages** | Re-navigating pages manually | **One-tap Kurdish, Arabic & English** with portal sync |
+| **Saving Final Results** | Awkward browser print layout | **One-tap official PDF & Print** ready to share or save |
 
 ---
 
-## Core Capabilities
+## Product Highlights
+
+<div align="center">
+<img src="assets/features-en.png" alt="Live Grade Alerts, 8-Hour Absence Guard, One-Tap Official PDF" width="100%" />
+</div>
+
+<br />
 
 ### Instant Offline-First Academic Hub
-- **Zero-Wait Startup:** Your home overview, registered modules, activity marks, exam schedule, absence hours, and student profile load immediately from your device and update smoothly in the background.
-- **Public University Dashboard:** Browse university-wide statistics, visual charts, committee directories, and downloadable PDF schedules—even in guest mode without signing in.
-- **Dormitory & Student Profile:** Quick access to your student code, college, department, semester details, and dormitory status with one-tap field copying.
+- **Zero-Wait Launch:** Your home overview, registered modules, activity marks, exam schedule, absence hours, and student profile appear immediately—even offline—and refresh smoothly in the background.
+- **Public University Dashboard:** Explore university statistics, visual charts, committee directories, and downloadable schedule PDFs even in guest mode without signing in.
+- **Profile & Dormitory:** Quick access to your student code, college, department, semester details, and dormitory status with one-tap field copying.
 
-### Smart Automation & Proactive Alerts
-- **Automatic Grade & Absence Monitoring:** Choose your preferred check interval (from **15 minutes up to 3 hours**) and get notified the moment an activity score, total mark, or absence hour changes.
-- **Change-History Timeline:** Every updated score or attendance entry is recorded in a dedicated Updates timeline with unread badges so you never miss what changed or when.
-- **Cross-Language Accuracy:** Switch freely between Kurdish Sorani, Arabic, and English without triggering duplicate or false grade notifications.
-- **Background Survival Assistant:** Built-in battery & autostart diagnostics with direct device settings shortcuts for **Xiaomi / HyperOS / MIUI**, **Samsung OneUI**, **OPPO / Realme**, **Vivo**, **Honor / Huawei**, and stock Android.
+### Smart Automation & Reliable Alerts
+- **Background Monitoring:** Choose your check interval (every **15 minutes up to 3 hours**) and get notified the moment a score, total grade, or absence hour changes.
+- **Updates Timeline:** Every grade or absence change is logged chronologically with unread badges so nothing slips past you.
+- **Cross-Language Accuracy:** Switch freely between Kurdish Sorani, Arabic, and English without triggering duplicate or false alerts.
+- **OEM Battery Survival Guide:** Built-in background health checks and direct settings shortcuts for **Xiaomi / HyperOS / MIUI**, **Samsung**, **OPPO / Realme**, **Vivo**, and **Honor / Huawei**.
 
-### Designed for Clarity, Privacy & Control
-- **Multiple Viewing Modes:** View module breakdowns as spacious **Cards**, a compact **Grid**, or a classic full **Table**, plus detailed module workload pages.
-- **Official Final Results Print & PDF:** Generate and save or print your formatted official university final results sheet in one tap.
-- **Biometric & PIN Protection:** Lock the app with fingerprint, face unlock, or device PIN with configurable auto-lock delays and screenshot / task-switcher privacy protection.
-- **Direct Portal Connection:** Signs in via the built-in browser or session cookie and communicates directly with `bologna.epu.edu.iq`—with **zero ads** and **no intermediary servers**.
-- **7 Curated Themes & Palettes:** Personalize your look with **Material You (Dynamic)**, **EPU Navy**, **AMOLED Black**, **Yin & Yang**, **Emerald**, **Amethyst**, and **Sunset**, across Light, Dark, or System modes.
-- **Seamless In-App Updates:** Check for new releases directly inside Settings and download verified updates effortlessly.
+### Privacy, Clarity & Personalization
+- **Flexible Viewing Modes:** Switch between **Cards**, **Grid**, and full **Table** layouts for grades, plus detailed module workload breakdowns.
+- **Biometric & PIN Lock:** Protect your portal with fingerprint, face unlock, or device PIN, configurable auto-lock delays, and screen privacy protection.
+- **Direct Encrypted Connection:** Communicates directly with `bologna.epu.edu.iq` with **zero ads** and **no intermediary servers**.
+- **7 Signature Palettes:** Choose from **Dynamic (Material You)**, **EPU Navy**, **AMOLED Black**, **Yin & Yang**, **Emerald**, **Amethyst**, and **Sunset** across Light, Dark, or System themes.
+- **In-App Update Checker:** Check for and install new verified releases right inside Settings.
 
 ---
 
-## Download & Installation
+## Download & Verification
 
 1. Open the [**Latest Release (`v1.0.0`)**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) page and download the signed `.apk` file.
-2. Open the downloaded file on your Android device (**Android 8.0 or newer**) and allow installation when prompted.
-3. *(Optional)* Verify the official APK signing certificate **SHA-256** fingerprint below before installing:
+2. Tap the file on your Android phone (**Android 8.0 or newer**) and allow installation if prompted.
+3. *(Optional)* Confirm the APK's authenticity using the official signing certificate below:
 
 > [!IMPORTANT]
 > **Official Signing Certificate (SHA-256):**  
@@ -70,7 +78,8 @@ Checking grades, attendance limits, exam schedules, and final results on a phone
 
 <div align="center">
 
-Developed by **Mohammed Sabir ([ProCraftKRD](https://t.me/ProCraftKRD))**  
-[Latest Releases](https://github.com/ProCraftKRD/EPU-Bologna-app/releases) · [Report an Issue](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) · [Telegram](https://t.me/ProCraftKRD)
+Crafted by **Mohammed Sabir ([ProCraftKRD](https://t.me/ProCraftKRD))**
+
+[Download Latest Release](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) &nbsp;·&nbsp; [Report an Issue](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) &nbsp;·&nbsp; [Telegram](https://t.me/ProCraftKRD)
 
 </div>
