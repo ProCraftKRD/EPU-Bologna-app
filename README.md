@@ -56,16 +56,6 @@
 ### Fixes
 - Fixed long status labels on Home cards in English, Kurdish Sorani, and Arabic.
 
-### Previously in `v1.2.0`
-
-- **Interactive Exam Registration:** **Register**, **Freeze Mark**, **Drop**, **Withdraw**, and **Undo Drop** natively across Cards, Grid, Table, and detail sheets—with safety confirmation prompts, official notice & window dates, coursework eligibility notes, and the official **Exam Registration Guide (PDF)**.
-- **Final Results & Exam Alerts:** Monitors **Final Results** and **Exam Registrations** in background and foreground syncs with trilingual notifications, Updates Sheet deep-links, and language-switch false-alert protection.
-- **Arabic Mode & Parser Fixes:** Fixed Home hero module count (`0` -> real count), Grades ECTS badges & localized Arabic titles, Absence thresholds/remaining hours/notes, Final Results status & footer localization, and Exams/Modules/Public Stats Arabic support.
-
-### Previously in `v1.1.0`
-
-- **Predictive Back Navigation & Floating Updater:** Live destination previews across tabs, sub-pages, and Grades views plus a lightweight floating in-app updater above the bottom bar.
-
 ---
 
 ## `v1.0.0` Release Milestones
