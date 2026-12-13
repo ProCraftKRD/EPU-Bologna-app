@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20v1.3.0&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%7C%20%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%20%7C%20English-1A417A?style=for-the-badge)](README.ar.md)
 [![Direct HTTPS](https://img.shields.io/badge/%D8%A8%D9%84%D8%A7%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-HTTPS%20%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
