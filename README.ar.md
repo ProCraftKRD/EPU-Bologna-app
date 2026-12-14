@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.3.2](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20v1.3.2&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%7C%20%DA%A9%D9%88%D8%B1%D8%AF%DB%8C%20%7C%20English-1A417A?style=for-the-badge)](README.ar.md)
 [![Direct HTTPS](https://img.shields.io/badge/%D8%A8%D9%84%D8%A7%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-HTTPS%20%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -39,22 +39,12 @@
 
 ---
 
-## الجديد في الإصدار `v1.3.0`
+## الجديد في الإصدار `v1.3.2`
 
-### منصة EPU Moodle (جديد)
-- تسجيل الدخول إلى EPU Moodle وفتحه من الشريط العلوي للرئيسية أو من تبويب البوابة ↔ Moodle الجديد.
-- عرض مقرراتك ودرجاتك والمواعيد النهائية القادمة، وتحديد الأنشطة كمكتملة.
-- فتح الواجبات (مع إمكانية رفع الملفات)، والاختبارات، والمنتديات، وبقية أنشطة المقرر.
-- استخدام تقويم ورسائل Moodle، والبحث في دليل المقررات، والتسجيل في المقررات.
-- رفع وإدارة ملفاتك الخاصة، وعرض شاراتك (Badges).
-- تعديل ملفك الشخصي في Moodle واختيار تفضيلات الإشعارات.
-
-### تحسينات
-- تعيين صورتك الشخصية من الكاميرا أو المعرض أو الملفات، مع القص وتغيير الحجم، في كلٍ من البوابة وMoodle.
-- يتم الآن حفظ اختيارك لطريقة العرض (بطاقات / شبكة / جدول) عبر التطبيق.
-
-### إصلاحات
-- إصلاح عرض تسميات الحالة الطويلة في بطاقات الرئيسية باللغات الإنجليزية والكردية السورانية والعربية.
+- **تبديل الحساب:** التنقل بين حسابات البوابة المحفوظة دون إلغاء جلستك النشطة، وتسجيل الدخول بنقرة واحدة من صفحة تسجيل الدخول (اضغط مطولاً على أي حساب محفوظ لإزالته).
+- **مزامنة Moodle والملف الشخصي لكل حساب:** يحتفظ كل حساب محفوظ بجلسته الخاصة في Moodle وصورته الشخصية.
+- **إجراءات الحساب جنباً إلى جنب وتنبيه تسجيل الخروج:** إضافة زري تبديل الحساب وتسجيل الخروج جنباً إلى جنب في الإعدادات والملف الشخصي مع تنبيه واضح عند تسجيل الخروج.
+- **عرض السجلات في جميع الصفحات:** إضافة زر عرض السجلات بجانب زر إعادة المحاولة في بطاقات الأخطاء عبر التطبيق.
 
 ---
 
@@ -73,8 +63,8 @@
 
 | العنصر | القيمة |
 | :--- | :--- |
-| **أحدث إصدار** | [**`v1.3.0` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `A5D0B50E62D7DB7EF92D48835477A5B2DA07A7F5673654FEBD42C9A7263C1CEA` |
+| **أحدث إصدار** | [**`v1.3.2` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `9543EA149DA8CF3FAFFCD989C8E4B2E628A1E83D4A6E4BFE8A16E805E7016B74` |
 | **بصمة التوقيع (SHA-256)** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---
