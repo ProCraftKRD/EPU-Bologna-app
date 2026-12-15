@@ -62,7 +62,7 @@
 | العنصر | القيمة |
 | :--- | :--- |
 | **أحدث إصدار** | [**`v1.3.3` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `A2331D251FEF734F5D4BE2CB004BE00E71D4282CDA444F4BEC9B7EBC96AF9B47` |
+| **APK SHA-256** | `7404E64391D86FC250AAB9441246672416DE012A41566C59DCC77A8848E44FFF` |
 | **بصمة التوقيع (SHA-256)** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---
