@@ -8,7 +8,7 @@
 
 <br /><br />
 
-[![Download v1.3.2](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.3.2&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
+[![Download v1.3.3](https://img.shields.io/github/v/release/ProCraftKRD/EPU-Bologna-app?label=Download%20v1.3.3&style=for-the-badge&color=2563EB)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B-0F766E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20CKB%20%7C%20AR-1A417A?style=for-the-badge)](README.md)
 [![Direct HTTPS](https://img.shields.io/badge/Zero%20Ads-Direct%20HTTPS-15803D?style=for-the-badge)](https://github.com/ProCraftKRD/EPU-Bologna-app)
@@ -39,12 +39,10 @@
 
 ---
 
-## What's New in `v1.3.2`
+## What's New in `v1.3.3`
 
-- **Switch Account:** Switch between saved portal accounts without revoking your active session, and sign back in with one tap from the Login screen (long-press any saved account to remove it).
-- **Per-Account Moodle & Profile Sync:** Each saved account keeps its own Moodle session and profile picture.
-- **Side-by-Side Account Actions & Sign-Out Notice:** Added Switch Account and Sign Out side-by-side in both Settings and Profile, with a clear confirmation notice when signing out.
-- **Show Logs Across All Pages:** Added a direct Show Logs action alongside Retry on error cards across the app.
+- **Temporary Login Token:** Share temporary access to your account with someone you trust without ever sharing your email or password. Copy your token from **Settings → Account Session** (protected by fingerprint, face, or device PIN), and sign in with it directly from the **Login** screen.
+- **Instant Revocation on Sign-Out:** Signing out of your account immediately revokes the active session and any Temporary Login Token shared from it, automatically logging out any other device using it.
 
 ---
 
@@ -63,8 +61,8 @@
 
 | Item | Value |
 | :--- | :--- |
-| **Latest Release** | [**`v1.3.2` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
-| **APK SHA-256** | `9543EA149DA8CF3FAFFCD989C8E4B2E628A1E83D4A6E4BFE8A16E805E7016B74` |
+| **Latest Release** | [**`v1.3.3` Signed APK**](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) |
+| **APK SHA-256** | `A2331D251FEF734F5D4BE2CB004BE00E71D4282CDA444F4BEC9B7EBC96AF9B47` |
 | **Signing Certificate SHA-256** | `E1:53:A0:42:D8:74:2D:8F:C4:D9:D7:79:FB:42:AA:80:49:08:67:61:78:AB:81:18:55:CB:51:ED:96:B3:EA:6F` |
 
 ---
