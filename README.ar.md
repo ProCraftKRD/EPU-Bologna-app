@@ -18,7 +18,7 @@
 ---
 
 > [!NOTE]
-> **بولونيا EPU** عميل أندرويد مستقل ومغلق المصدر لطلبة **جامعة أربيل التقنية (EPU)** من تطوير **Mohammed Sabir (ProCraftKRD)**. يتطلب التطبيق تسجيل الدخول بحسابك الجامعي النشط (`@epu.edu.iq`) وتتصل جميع الطلبات مباشرةً مع `bologna.epu.edu.iq`.
+> **سياسة الكود المؤسسي:** تم بناء هذا التطبيق لطلبة **جامعة أربيل التقنية (EPU)**، لذلك يُحفظ مستودع الكود المصدري الكامل (Kotlin) خاصاً لأسباب أمنية ومؤسسية. تُستضاف هنا الإصدارات الموقعة والوثائق فقط. **لمديري التوظيف ومراجعي التدريب الصيفي:** يتوفر عرض تجريبي مباشر ومراجعة خاصة للمعمارية والكود عند الطلب. وللاطلاع على كود Kotlin عام قابل للمراجعة الكاملة، راجع مشروع **[Zhmyrar](https://github.com/ProCraftKRD/Zhmyrar)**. يتطلب التطبيق تسجيل الدخول بحسابك الجامعي النشط (`@epu.edu.iq`) وتتصل جميع الطلبات مباشرةً مع `bologna.epu.edu.iq`.
 
 ## القدرات الرئيسية
 
@@ -69,8 +69,8 @@
 
 <div align="center">
 
-تطوير **Mohammed Sabir ([ProCraftKRD](https://t.me/ProCraftKRD))**
+تطوير **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**
 
-[الإصدارات](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) &nbsp;·&nbsp; [الإبلاغ عن مشكلة](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) &nbsp;·&nbsp; [تيليجرام](https://t.me/ProCraftKRD)
+[الموقع الشخصي](https://procraftkrd.cc.cd/) &nbsp;·&nbsp; [الإصدارات](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) &nbsp;·&nbsp; [الإبلاغ عن مشكلة](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) &nbsp;·&nbsp; [قناة تيليجرام](https://t.me/ProCraftKRD)
 
 </div>

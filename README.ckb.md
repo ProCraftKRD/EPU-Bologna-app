@@ -18,7 +18,7 @@
 ---
 
 > [!NOTE]
-> **بۆڵۆنیای EPU** ئەپێکی سەربەخۆ و داخراوی (Closed-Source) ئەندرۆیدە بۆ قوتابییانی **زانکۆی پۆلیتەکنیکی هەولێر (EPU)** لەلایەن **Mohammed Sabir (ProCraftKRD)**. چوونەژوورەوە بە هەژماری چالاکی `@epu.edu.iq` پێویستە و هەموو زانیارییەکان ڕاستەوخۆ لە `bologna.epu.edu.iq` وەردەگیرێن.
+> **سیاسەتی سەرچاوەی دامەزراوەیی:** ئەم ئەپە بۆ قوتابییانی **زانکۆی پۆلیتەکنیکی هەولێر (EPU)** دروستکراوە، بۆیە کۆدی سەرچاوەی تەواوی (Kotlin) لە مەخزەنی تایبەتدا دەپارێزرێت بۆ ئاسایشی بڵاوکردنەوە. لێرەدا تەنها وەشانە واژۆکراوەکان و بەڵگەنامەکان دانراون. **بۆ بەڕێوەبەرانی تەکنیکی و پشکنەرانی مەشقی هاوینە:** نمایشێکی ڕاستەوخۆ و پێداچوونەوەی تایبەتی کۆد لەسەر داواکاری بەردەستە. بۆ بینینی کۆدی گشتیی Kotlin بۆ پشکنین، سەیری پرۆژەی **[Zhmyrar](https://github.com/ProCraftKRD/Zhmyrar)** بکە. چوونەژوورەوە بە هەژماری چالاکی `@epu.edu.iq` پێویستە و هەموو زانیارییەکان ڕاستەوخۆ لە `bologna.epu.edu.iq` وەردەگیرێن.
 
 ## توانستە سەرەکییەکان
 
@@ -69,8 +69,8 @@
 
 <div align="center">
 
-گەشەپێدراوە لەلایەن **Mohammed Sabir ([ProCraftKRD](https://t.me/ProCraftKRD))**
+گەشەپێدراوە لەلایەن **Mohammed Sabir ([ProCraftKRD](https://github.com/ProCraftKRD))**
 
-[وەشانەکان](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) &nbsp;·&nbsp; [گەیاندنی کێشە](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) &nbsp;·&nbsp; [تیلێگرام](https://t.me/ProCraftKRD)
+[پۆرتفۆلیۆ](https://procraftkrd.cc.cd/) &nbsp;·&nbsp; [وەشانەکان](https://github.com/ProCraftKRD/EPU-Bologna-app/releases/latest) &nbsp;·&nbsp; [گەیاندنی کێشە](https://github.com/ProCraftKRD/EPU-Bologna-app/issues) &nbsp;·&nbsp; [کەناڵی تێلیگرام](https://t.me/ProCraftKRD)
 
 </div>
